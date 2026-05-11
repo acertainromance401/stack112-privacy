@@ -1,2 +1,11 @@
 theme: jekyll-theme-minimal
 title: STACK112 Privacy Policy
+description: STACK112 iOS 앱 개인정보처리방침
+github:
+  is_project_page: true
+  repository_url: https://github.com/acertainromance401/AI_SYS_Personal
+  repository_nwo: acertainromance401/AI_SYS_Personal
+  repository_name: AI_SYS_Personal
+  owner_url: https://github.com/acertainromance401
+  owner_name: acertainromance401
+show_downloads: false
